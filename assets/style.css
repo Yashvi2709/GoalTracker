@@ -1,0 +1,276 @@
+/* ==================== GoalTrackr Modern Unified Theme ==================== */
+
+/* ---------------- General Reset ---------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* ---------------- Body & Background ---------------- */
+body {
+    background: linear-gradient(135deg, #d0e7ff, #ffffff);
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.5s ease;
+    padding: 20px 0;
+}
+
+/* ================= LOGIN & REGISTRATION PAGES ================= */
+.auth-box {
+    width: 320px;
+    padding: 30px 25px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+    text-align: center;
+    color: #333;
+    margin: 50px auto;
+}
+
+/* Headings */
+.auth-box h2 {
+    font-size: 1.6rem;
+    margin-bottom: 18px;
+    color: #0052cc;
+}
+
+/* Inputs */
+.auth-box input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 14px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.3s ease;
+}
+.auth-box input:focus {
+    border-color: #0052cc;
+    box-shadow: 0 0 6px rgba(0,82,204,0.25);
+}
+
+/* Buttons */
+.auth-box button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #0052cc, #1a8cff);
+    color: white;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.auth-box button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Links */
+.auth-box p a {
+    color: #0052cc;
+    text-decoration: none;
+    font-weight: 500;
+}
+.auth-box p a:hover {
+    text-decoration: underline;
+}
+
+/* Error messages */
+.auth-box .error {
+    color: #ff4d4f;
+    margin-bottom: 10px;
+}
+
+/* ================= COMMON CONTAINER (Dashboard, Add Goal, etc.) ================= */
+.container:not(.auth-box) {
+    width: 85%;
+    max-width: 750px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    padding: 25px 30px;
+    margin: 30px auto;
+    animation: fadeIn 0.5s ease;
+}
+
+/* ---------------- Navbar ---------------- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #0052cc, #1a8cff);
+    padding: 12px 20px;
+    color: white;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+.navbar h3 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 15px;
+    transition: 0.2s;
+}
+.navbar a:hover {
+    opacity: 0.85;
+}
+
+/* ---------------- Tables ---------------- */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 12px;
+    margin-top: 25px;
+    background: #f7f9fc;
+    border-radius: 12px;
+    overflow: hidden;
+}
+th {
+    background: #0052cc;
+    color: white;
+    text-align: left;
+    padding: 12px 15px;
+}
+td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #eee;
+}
+td strong {
+    color: #222;
+}
+a.delete {
+    color: #ff4d4f;
+    text-decoration: none;
+}
+a.delete:hover {
+    text-decoration: underline;
+}
+
+/* ---------------- Progress Bar ---------------- */
+.bar {
+    width: 100%;
+    height: 16px;
+    background: #f0f0f0;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 6px;
+}
+.bar div {
+    height: 16px;
+    width: 0%;
+    border-radius: 12px;
+    transition: width 0.5s ease-in-out, background 0.5s ease-in-out;
+}
+
+/* ---------------- Buttons (Dashboard & Forms) ---------------- */
+button, .navbar a.button {
+    background: linear-gradient(90deg, #0052cc, #1a8cff);
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+button:hover, .navbar a.button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* Progress Button */
+.progress-btn.progress-action-btn {
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    margin-right: 5px;
+    color: white;
+    font-weight: 500;
+    background: linear-gradient(135deg, #1a8cff, #0052cc);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.progress-btn.progress-action-btn:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* Done Button */
+.progress-btn.done-btn {
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    color: white;
+    font-weight: 500;
+    background: linear-gradient(135deg, #28a745, #5cd65c);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.progress-btn.done-btn:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* Disabled Buttons */
+.disabled-btn {
+    opacity: 0.5;
+    cursor: not-allowed;
+    box-shadow: none !important;
+    transform: none !important;
+}
+
+/* ---------------- Forms ---------------- */
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+}
+input:focus, textarea:focus {
+    border-color: #0052cc;
+    outline: none;
+    box-shadow: 0 0 8px rgba(0,82,204,0.15);
+}
+
+/* Add Goal Textarea */
+.goal-form textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* ---------------- Headings ---------------- */
+h2 {
+    color: #0052cc;
+    text-align: center;
+    margin-top: 18px;
+}
+
+/* ---------------- Animations ---------------- */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------------- Responsive ---------------- */
+@media (max-width: 768px) {
+    .container:not(.auth-box) {
+        width: 95%;
+        padding: 20px 20px;
+    }
+    .navbar h3 {
+        font-size: 1.2rem;
+    }
+}
